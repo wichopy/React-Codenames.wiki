@@ -8,3 +8,4 @@
 * This continues until all words for a team are found. First team to find all their words win!
 * Picking assassin is insta-lose.
 
+One day, there will be custom rules...
